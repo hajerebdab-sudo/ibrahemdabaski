@@ -1,0 +1,354 @@
+/* إعدادات الصفحة العامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5; /* خلفية رمادية فاتحة مريحة للعين */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* الحاوية الرئيسية للـ CV */
+.cv-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 850px; /* العرض المثالي لصفحة الـ CV */
+    min-height: 297mm; /* يعادل طول صفحة A4 تقريباً */
+    display: flex; /* عشان نقسموا الصفحة لعمودين بجنب بعض */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* ظل خفيف يعطي فخامة للتصميم */
+}
+/* تنسيق العمود الجانبي (الغامق) */
+.sidebar {
+    background-color: #2c3e50; /* اللون الكحلي الغامق الفخم */
+    color: #ffffff; /* لون النص أبيض عشان يوضح */
+    width: 35%; /* العمود الجانبي ياخد 35% من عرض الصفحة */
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* مسافة ثابتة ومريحة بين الأقسام */
+}
+
+/* قسم الصورة الشخصية */
+.profile-section {
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%; /* باش تطلع الصورة دائرية بالظبط */
+    object-fit: cover;
+    border: 3px solid #ffffff; /* إطار أبيض خفيف حول الصورة */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* العناوين الموحدة في العمود الجانبي */
+.sidebar-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 1.5px; /* مسافة خفيفة بين الحروف تعطي مظهر مودرن */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3); /* خط رفيع تحت العنوان */
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+/* قسم معلومات الاتصال */
+.contact-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* مسافة بين الأيقونة والنص */
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+.contact-item i {
+    color: #3498db; /* لون أزرق مريح للأيقونات */
+    width: 15px; /* توحيد عرض الأيقونات باش يجن مستفات عمودياً */
+    text-align: center;
+}
+
+/* قسم التعليم في العمود الجانبي */
+.education-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.education-item {
+    font-size: 0.85rem;
+}
+
+.education-date {
+    color: #3498db; /* نفس لون الأيقونات عشان التناسق */
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+.education-degree {
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.education-school {
+    color: #bdc3c7; /* رمادي فاتح لاسم الجامعة */
+}
+
+/* قائمة المهارات الشخصية */
+.skills-list {
+    list-style: none; /* نحينا النقاط السوداء التقليدية */
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.85rem;
+}
+
+.skills-list li {
+    position: relative;
+    padding-left: 15px;
+}
+
+/* إضافة نقطة مخصصة وأنيقة قبل كل مهارة */
+.skills-list li::before {
+    content: "•";
+    color: #3498db;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* تنسيق الجزء الرئيسي (الأيمن الفاتح) */
+.main-content {
+    width: 65%; /* يأخذ باقي مساحة الصفحة */
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* مسافة مريحة بين الأقسام الرئيسية */
+    background-color: #ffffff;
+}
+
+/* هيدر الاسم والوظيفة */
+.main-header {
+    border-bottom: 2px solid #2c3e50; /* خط سميك كحلي تحت الاسم */
+    padding-bottom: 15px;
+    margin-bottom: 5px;
+}
+
+.main-header h1 {
+    font-size: 2.4rem;
+    font-weight: 300; /* خط خفيف للاسم الأول */
+    color: #2c3e50;
+    letter-spacing: 1px;
+}
+
+/* الكلاس الخاص بتخثين اللقب (ADBESKE) */
+.bold-text {
+    font-weight: 700; /* خط عريض للقب باش يطلع زي التصميم */
+}
+
+.main-header .job-title {
+    font-size: 0.9rem;
+    color: #7f8c8d; /* لون رمادي هادي للوظيفة */
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+/* العناوين الرئيسية في الجزء الأيمن */
+.section-title {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    position: relative;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #3498db; /* خط أزرق مميز تحت كل عنوان رئيسي */
+    display: inline-block; /* يخلي الخط على قد الكلمة بالظبط */
+}
+
+/* تنسيق فقرة النبذة التعريفية */
+.profile-section-main p {
+    font-size: 0.9rem;
+    color: #34495e;
+    line-height: 1.6; /* مسافة مريحة بين الأسطر */
+    text-align: justify; /* محاذاة النص من الجانبين ليظهر بشكل احترافي */
+}
+
+/* حاوية قسم الخبرة */
+.experience-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* كل وظيفة مستقلة */
+.exp-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* الهيدر اللي يلم اسم الوظيفة والتاريخ */
+.exp-header {
+    display: flex;
+    justify-content: space-between; /* يرمي الاسم يسار والتاريخ يمين بالظبط */
+    align-items: center;
+}
+
+.job-title-sub {
+    font-size: 1rem;
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+/* صندوق التاريخ المميز */
+.exp-date {
+    font-size: 0.8rem;
+    background-color: #e8f4fd; /* خلفية زرقاء خفيفة جداً */
+    color: #2980b9; /* لون النص أزرق غامق */
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.company-name {
+    font-size: 0.88rem;
+    color: #7f8c8d;
+    font-weight: 500;
+    font-style: italic; /* خط مائل لاسم الشركة يعطي لمسة جمالية */
+}
+
+/* قائمة مهام الوظيفة */
+.exp-details {
+    list-style-type: square; /* نقاط على هيئة مربعات صغيرة وأنيقة */
+    margin-left: 20px;
+    margin-top: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.exp-details li {
+    font-size: 0.85rem;
+    color: #34495e;
+    line-height: 1.4;
+}
+
+/* تنسيق عنوان المشاريع الداخلية */
+.projects-sub-section {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed #bdc3c7; /* خط متقطع خفيف يفصل المشاريع عن الوظائف */
+}
+
+.projects-title-sub {
+    font-size: 0.95rem;
+    color: #2c3e50;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+/* شبكة المهارات الاحترافية */
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* يقسم المهارات لعمودين بجنب بعض */
+    gap: 15px 25px; /* مسافة بين السطور وبين الأعمدة */
+    margin-top: 5px;
+}
+
+.skill-bar-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.skill-name {
+    font-size: 0.85rem;
+    color: #34495e;
+    font-weight: 600;
+}
+
+/* الحاوية الرمادية الخلفية للخط */
+.progress-bar-container {
+    width: 100%;
+    height: 8px; /* سمك الخط */
+    background-color: #ecf0f1; /* لون رمادي فاتح جداً */
+    border-radius: 4px;
+    overflow: hidden; /* باش الخط الملون ما يرتش برا الحاوية */
+}
+
+/* الخط الأزرق الملون اللي يتحكم في النسبة */
+.progress-bar {
+    height: 100%;
+    background-color: #3498db; /* لون أزرق مميز ونشط */
+    border-radius: 4px;
+    /* النسبة المئوية أخذها الـ CSS طول من الـ style="width: %" اللي درناها في الـ HTML */
+}
+
+/* قائمة الدورات التدريبية */
+.courses-list {
+    list-style-type: none; /* نحينا النقاط التقليدية */
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.courses-list li {
+    font-size: 0.85rem;
+    color: #34495e;
+    line-height: 1.4;
+    position: relative;
+    padding-left: 15px;
+}
+
+/* إضافة شرطة زرقاء أنيقة قبل كل دورة */
+.courses-list li::before {
+    content: "–";
+    color: #3498db;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* --- تنسيق الشاشات الصغيرة (الموبايل) --- */
+@media (max-width: 768px) {
+    .cv-container {
+        flex-direction: column; /* يقلب العمودين ويخليهم تحت بعض */
+        max-width: 100%;
+    }
+
+    .sidebar {
+        width: 100%; /* العمود الكحلي ياخذ العرض كاملاً فوق */
+    }
+
+    .main-content {
+        width: 100%; /* الجزء الأبيض ياخذ العرض كاملاً لوطى */
+        padding: 30px 20px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr; /* المهارات تولي تحت بعضها بدل عمودين */
+    }
+
+    .exp-header {
+        flex-direction: column; /* اسم الوظيفة والتاريخ يجوا تحت بعض */
+        align-items: flex-start;
+        gap: 5px;
+    }
+}
